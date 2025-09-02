@@ -1,0 +1,267 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    color: #ffffff;
+    background: linear-gradient(to bottom right, #22A4B0, #37C5CC);
+    text-align: center;
+}
+.test {
+    display: flex;
+}
+
+header {
+    background-color:  #37C5CC;
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #ffffff;
+}
+.ehe {
+    background-color: #22A4B0;
+    color: #ffffff;
+    width: 100px;
+    height: 40px;
+    border-radius: 40px;
+    margin-left: 10px;
+}
+
+.header-content{
+    display: flex;
+}
+
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-right: 40px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 10px;
+    margin-top: 2px;
+    margin-left: -700px;
+}
+
+i{
+    font-size: 2em;
+    color: black;
+    margin-top: 5px;
+}
+
+.social-icons1 {
+    display: flex;
+    gap: 10px;
+    margin-left: 685px;
+}
+
+section {
+    padding: 60px 30px;
+    text-align: cemter;
+}
+
+#home h2 {
+    font-size: 36px;
+    color: #ffffff;
+}
+
+#home h3 {
+    font-size: 24px;
+    color: #ffffff;
+}
+
+#about {
+    background: linear-gradient(to bottom right, #37C5CC, #37C5CC);
+    padding: 50px;
+}
+
+.about-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    text-align: left;
+    color: #ffffff;
+}
+
+.header-content a{
+    margin-left: 100px;
+    margin-top: -180px;
+}
+
+.skills{
+    background: linear-gradient(to bottom right, #37C5CC, #37C5CC);
+    padding: 50px;
+}
+
+.skills-list, .project-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.skills-list img{ 
+    background: linear-gradient(to bottom right, #37C5CC, #37C5CC);
+    width: 151px;
+    height: 170px;
+    border-radius: 15px;
+    margin-right: 60px;
+    margin-left: 20px;
+    margin-bottom: 30px;
+    margin-top: 30px;
+}
+
+.project-item img {
+    width:200px;
+    height:450px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    margin-top: 30px;
+}
+.project-item {
+    background-color:#37C5CC;
+    padding: 15px;
+    border-radius: 15px;
+    width: 1545px;
+    height: 735px;
+    margin-bottom: 30px;
+}
+
+#contact {
+    background-color:  #37C5CC;
+    height: 300px;
+}
+
+form input, form textarea {
+    width: 50%;
+    padding: 10px;
+    margin-bottom: 10px;
+    margin-right: 300px;
+    margin-left: 400px;
+    border-radius: 5px;
+    border: none;
+}
+
+form button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color:#22A4B0;
+    color: #ffffff;
+}
+
+footer {
+    background-color: #22A4B0;
+    padding: 20px;
+    text-align: center;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #22A4B0;
+    color: #ffffff;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 20px;
+}
+
+.btn:hover {
+    background-color: #22A4B0;
+}
+@media screen and (max-width: 764px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .header-content h1 {
+        font-size: 1.5rem;
+        margin-right: 0;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .social-icons {
+        flex-direction: row;
+        justify-content: center;
+        margin-right: 0;
+        margin-top: 30px;
+    }
+
+    .social-icons1 {
+        flex-direction: row;
+        justify-content: center;
+        margin: 0;
+    }
+
+    section {
+        padding: 40px 10px;
+    }
+
+    #about {
+        padding: 1.5rem 1rem;
+        margin: 1.5rem 0;
+    }
+
+    .about-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .skills, .project-item {
+        padding: 20px;
+    }
+
+    .skills-list img, .project-item img {
+        width: 100%;
+        height: auto;
+        margin: 10px 0;
+    }
+
+    .project-item {
+        width: auto;
+        height: auto;
+    }
+
+    form input,
+    form textarea {
+        width: 85%;
+        margin: 10px auto;
+    }
+
+    form button {
+        margin: 0 auto;
+        display: block;
+    }
+
+    footer {
+        font-size: 0.7rem;
+    }
+
+    .btn {
+        width: 85%;
+        padding: 15px;
+        margin: 10px auto;
+        display: block;
+    }
+}
+.Nama {
+    text-align: left;
+}
